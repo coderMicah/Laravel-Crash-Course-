@@ -1,0 +1,103 @@
+{
+  "title": "A safer set",
+  "question": "Three familiar ways to show a title, a salary, and a description. The ordinary list is still there, measured against Indeed, LinkedIn Jobs, and a plain Laravel tutorial list.",
+  "options": [
+    {
+      "id": "classified",
+      "label": "Classified column",
+      "lineage": "newspaper job classifieds",
+      "thesis": "The jobs page is a classified column: title and pay on one line, the description set small beneath.",
+      "palette": ["#c8c4bb", "#141414", "#1c3d6e", "#9d1c2b"],
+      "materials": ["cool newsprint", "column rules", "condensed gothic titles"],
+      "viewport": "A masthead reads Job Listings, a red rule marks the column, and each listing is a bold title with the salary on the same line and the description under it.",
+      "risk": "If the type gets large and the column gets wide, it turns into a blog. It has to stay dense.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "masthead", "x": 0, "y": 0, "w": 12, "h": 1},
+          {"label": "jobs rule", "x": 3, "y": 1, "w": 6, "h": 1, "accent": true},
+          {"label": "title + salary", "x": 3, "y": 2, "w": 6, "h": 1},
+          {"label": "description", "x": 3, "y": 3, "w": 6, "h": 1},
+          {"label": "title + salary", "x": 3, "y": 5, "w": 6, "h": 1},
+          {"label": "description", "x": 3, "y": 6, "w": 6, "h": 2}
+        ]
+      },
+      "comp": ".impeccable/mocks/decision/classified.webp"
+    },
+    {
+      "id": "pay-stub",
+      "label": "Pay stub",
+      "lineage": "printed pay stub",
+      "thesis": "Each listing is a stub with three ruled lines, and the salary is the one figure on it.",
+      "palette": ["#e4efe4", "#163028", "#f7fbf7", "#8a9a8e"],
+      "materials": ["green security paper", "perforated edge", "ruled lines"],
+      "viewport": "A stack of pale green stubs. Each one labels Title, Salary, and Description, with the salary set large. Opening a listing isolates that stub.",
+      "risk": "A real stub names an employer and hours. Those lines have to stay off the page.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "Job Listings", "x": 2, "y": 0, "w": 8, "h": 1},
+          {"label": "title line", "x": 2, "y": 2, "w": 8, "h": 1},
+          {"label": "salary", "x": 2, "y": 3, "w": 8, "h": 2, "accent": true},
+          {"label": "description", "x": 2, "y": 5, "w": 8, "h": 2},
+          {"label": "next stub", "x": 2, "y": 8, "w": 8, "h": 2}
+        ]
+      },
+      "comp": ".impeccable/mocks/decision/pay-stub.webp"
+    },
+    {
+      "id": "record-table",
+      "label": "Record table",
+      "lineage": "database table view",
+      "thesis": "The list is the table the record already is: title and salary in columns, the description on the row you open.",
+      "palette": ["#f4f5f7", "#ffffff", "#1b1e27", "#2a62d6"],
+      "materials": ["hairline grid", "tabular figures", "quiet column header"],
+      "viewport": "A bar reads Job Listings. Under it, a table: the title is the link, the salary is right-aligned, and the open row shows the description.",
+      "risk": "It can look like the database tool you already use, and then the page has not become its own thing.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "Job Listings", "x": 0, "y": 0, "w": 12, "h": 1},
+          {"label": "title", "x": 1, "y": 2, "w": 6, "h": 1},
+          {"label": "salary", "x": 8, "y": 2, "w": 3, "h": 1, "accent": true},
+          {"label": "title", "x": 1, "y": 3, "w": 6, "h": 1},
+          {"label": "salary", "x": 8, "y": 3, "w": 3, "h": 1},
+          {"label": "description", "x": 1, "y": 4, "w": 10, "h": 2}
+        ]
+      },
+      "comp": ".impeccable/mocks/decision/record-table.webp"
+    }
+  ],
+  "reroll": {
+    "registers": ["safer", "bolder"]
+  },
+  "buildPath": {
+    "value": "code",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "label": "The ordinary list",
+    "thesis": "The plain job list, held to Indeed and LinkedIn’s reading order and a Laravel tutorial’s plainness, without their extra facts.",
+    "palette": ["#ffffff", "#111827", "#1d4ed8"],
+    "materials": ["flat page", "text links", "a single column"],
+    "viewport": "A top bar and a stack of titles. Salary sits under each title. The description is on the record. No company, no logo, no apply.",
+    "risk": "Next to a tutorial page it can be the same list with tidier spacing.",
+    "wireframe": {
+      "cols": 12,
+      "rows": 10,
+      "regions": [
+        {"label": "nav", "x": 0, "y": 0, "w": 12, "h": 1},
+        {"label": "title", "x": 1, "y": 2, "w": 8, "h": 1, "accent": true},
+        {"label": "salary", "x": 1, "y": 3, "w": 4, "h": 1},
+        {"label": "title", "x": 1, "y": 5, "w": 8, "h": 1, "accent": true},
+        {"label": "salary", "x": 1, "y": 6, "w": 4, "h": 1}
+      ]
+    },
+    "comp": ".impeccable/mocks/decision/canon.webp"
+  },
+  "steer": true
+}
